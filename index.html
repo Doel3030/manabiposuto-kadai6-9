@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>まなびぽすと</title>
+</head>
+
+<body>
+
+<img src="img/ロゴ.png" class="main-image" alt="ロゴ">
+
+<p class="fade-up">こんなお悩みありませんか？</p>
+<img src="img/comic1.png" class="fade-up" alt="漫画1ページ目" style="margin-bottom: 16px;">
+<img src="img/kadai6_nayami.png" class="fade-up" alt="お悩み" style="margin-bottom: 25px;">
+<p class="fade-up">そんなお子さまには</p>
+<img src="img/yajirushi.png" class="fade-up" alt="矢印" style="margin-bottom: 25px;">
+<img src="img/comic2.png" class="fade-up" alt="漫画2ページ目" >
+<img src="img/comic3.png" class="fade-up" alt="漫画3ページ目" >
+<img src="img/comic4.png" class="fade-up" alt="漫画4ページ目" >
+<img src="img/ロゴ.png" class="fade-up" alt="ロゴ" style="margin-top: 20px;">
+<p class="fade-up" style="margin-bottom: 30px;">”まなびぽすと”はそんなお子さまの<br>”学び嫌い”の克服をお手伝いします！<p>
+<img src="img/kadai6_syoukai.png" class="fade-up" alt="商品紹介" style="margin-top: 10px;">
+<img src="img/oyako.jpg" class="fade-up" alt="親子で遊んでいる画像" style="margin-top: 5px;">
+<p class="fade-up">体験者の声</p>
+
+
+<div class="frame">
+    <div class="track">
+
+        <!-- 1周目 -->
+        <div class="comment fade-up">
+            <img src="img/女性1.png" alt="女性1"><br>
+            <p class="balloon">
+                親子で一緒に遊びながら勉強できるので<br>
+                楽しく学べています！<br>
+                子供の学習理解度もわかるので安心です！<br>
+            </p>
+        </div>
+
+        <div class="comment">
+            <img src="img/女性2.png" alt="女性2">
+            <p class="balloon">
+                これで月額980円なんてお得！<br>
+                一緒に遊ぶことで親子の仲も深まり一石二鳥です！
+            </p>
+            
+        </div>
+
+        <!-- 2周目（繰り返し用） -->
+        <div class="comment">
+            <img src="img/女性1.png" alt="女性1">
+            <p class="balloon">
+                親子で一緒に遊びながら勉強できるので<br>
+                楽しく学べています！<br>
+                子供の学習理解度もわかるので安心です！
+            </p>
+        </div>
+
+        <div class="comment">
+            <img src="img/女性2.png" alt="女性2">
+            <p class="balloon">
+                これで月額980円なんてお得！<br>
+                一緒に遊ぶことで親子の仲も深まり一石二鳥です！
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<p class="fade-up">LINEにて相談受付中です！</p>
+
+<div class="fukidashi-01-12 fade-up blink">
+  <div class="gentei blink">限定特典あり！</div>
+</div>
+
+<a href="#">
+<img src="img/LINE.png" class="fade-up" alt="LINE登録" style="margin-top: 10px;">
+</a>
+
+<!-- スクロールアニメーション -->
+<script>
+const targets = document.querySelectorAll('.fade-up');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+targets.forEach(target => {
+    observer.observe(target);
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,210 @@
+/*背景の画像調整*/
+body {
+    background-image: url("img/haikei.png");
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: repeat-y;
+    background-color: white;
+    color: aliceblue;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* スクロール前・スクロール後で共通する設定 */
+.fade-up {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* スクロール後：表示 */
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/*メイン画像の調整*/
+.main-image {
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+}
+
+/*文字の調整*/
+p{
+    font-family: "Hiragino Sans", sans-serif;
+    font-size: clamp(18px, 4vw, 40px);
+    text-align: center;
+    color: rgb(247, 109, 143);
+    width: auto;
+}
+
+/* 画像と吹き出しを横並びにする */
+.comment {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* 女性の画像 */
+.comment img {
+    width: 25%;
+    height: auto;
+}
+
+/* 吹き出し */
+.balloon {
+    position: relative;
+    margin: 0;
+    padding: 15px;
+    flex: 1;
+    box-sizing: border-box;
+    color: #705211;
+    font-size: 16px;
+    background: #f0eac6;
+    border-radius: 12px;
+}
+
+/* 吹き出しのしっぽ */
+.balloon::before {
+    content: "";
+    position: absolute;
+    top: 40px;
+    left: -15px;
+
+    border: 8px solid transparent;
+    border-right: 8px solid #f0eac6;
+}
+
+/* 表示する範囲 */
+.frame {
+    overflow: hidden;
+    width: 100%;
+}
+
+/* 表示枠：1人分だけ表示 */
+.frame {
+    overflow: hidden;
+    width: 100%;
+}
+
+/* スライド全体 */
+.track {
+    display: flex;
+    width: max-content;
+    animation: slide 10s infinite;
+}
+
+/* 1人分の幅を画面いっぱいにする */
+.comment {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    width: 100vw;
+    flex-shrink: 0;
+    padding: 15px 5%;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/* 女性の画像 */
+.comment img {
+    width: 25%;
+    height: auto;
+    flex-shrink: 0;
+}
+
+/* 吹き出し */
+.comment .balloon {
+    position: relative;
+
+    flex: 1;
+    min-width: 0;
+
+    margin: 0;
+    padding: 20px;
+
+    box-sizing: border-box;
+    color: #705211;
+    font-size: 16px;
+    line-height: 1.8;
+
+    background: #f0eac6;
+    border-radius: 12px;
+}
+
+/* 吹き出しのしっぽ */
+.comment .balloon::before {
+    content: "";
+    position: absolute;
+    top: 40px;
+    left: -15px;
+    border: 8px solid transparent;
+    border-right: 8px solid #f0eac6;
+}
+
+/* スライド */
+@keyframes slide {
+    0%, 35% {
+        transform: translateX(0);
+    }
+
+    45%, 80% {
+        transform: translateX(-100vw);
+    }
+
+    90%, 100% {
+        transform: translateX(-200vw);
+    }
+}
+.fukidashi-01-12 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 40px;
+
+  &::before {
+    content: "";
+    width: 30px;
+    height: 5px;
+    box-sizing: border-box;
+    background-color: rgb(216, 38, 83);
+    rotate: 60deg;
+  }
+
+  &::after {
+    content: "";
+    width: 30px;
+    height: 5px;
+    box-sizing: border-box;
+    background-color: rgb(216, 38, 83);
+    rotate: -60deg;
+  }
+}
+
+.gentei{
+    font-size: 40px;
+    color: rgb(216, 38, 83);
+}
+
+/* 文字を点滅させる */
+.blink {
+    animation: blink-anim 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes blink-anim {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
